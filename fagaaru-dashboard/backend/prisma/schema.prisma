@@ -1,0 +1,62 @@
+// This is your Prisma schema file
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model EpidemicAlert {
+  id        String   @id @default(uuid())
+  disease   String   // "malaria", "dengue", "cholera", "covid19"
+  region    String   // "Dakar", "Thiès", etc.
+  caseCount Int
+  severity  String   // "low", "medium", "high", "critical"
+  status    String   @default("active") // "active", "resolved"
+  createdAt DateTime @default(now())
+}
+
+model HealthMetric {
+  id             String   @id @default(uuid())
+  date           DateTime
+  region         String
+  avgTemperature Float
+  avgHeartRate   Float
+  avgSpo2        Float
+  feverCount     Int
+  activeDevices  Int
+  consultations  Int
+}
+
+model PreventionContent {
+  id                String   @id @default(uuid())
+  disease           String   // "malaria", "dengue", "cholera", "covid19"
+  title             String
+  description       String
+  symptoms          String   // JSON array as string
+  transmissionModes String   // JSON array as string
+  preventionTips    String   // JSON array as string
+  imageUrl          String?
+  targetRegions     String?  // JSON array, null = national
+  priority          String   @default("normal") // "low", "normal", "high"
+  published         Boolean  @default(false)
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+}
+
+model EpidemicStats {
+  id                    String   @id @default(uuid())
+  disease               String   @unique // "rift-valley-fever", "covid-19", "malaria", "cholera", "ebola", "influenza"
+  totalCases            Int
+  activeCases           Int
+  recovered             Int
+  deaths                Int
+  severity              String   // "low", "moderate", "high", "critical"
+  trend                 String   // "increasing", "stable", "decreasing"
+  lastUpdated           DateTime
+  regionalDistribution  String   // JSON array: [{"region": "Dakar", "cases": 1520}]
+  createdAt             DateTime @default(now())
+  updatedAt             DateTime @updatedAt
+}

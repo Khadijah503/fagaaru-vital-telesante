@@ -1,0 +1,1008 @@
+{
+  "diseases": [
+    {
+      "id": "rift-valley-fever",
+      "name": "Fièvre de la Vallée du Rift",
+      "scientificName": "RVFV",
+      "color": "#FF9800",
+      "secondaryColor": "#2563EB",
+      "icon": "🦟",
+      "image": "assets/diseases/rvf.png",
+      "severity": 3,
+      "transmission": {
+        "modes": [
+          "vector",
+          "mosquito",
+          "contact"
+        ],
+        "description": "Transmission par piqûre de moustiques infectés ou contact direct avec le sang/tissus d'animaux infectés."
+      },
+      "symptoms": [
+        {
+          "name": "Fièvre",
+          "icon": "🔥",
+          "frequency": 90,
+          "description": "Fièvre élevée soudaine, souvent supérieure à 39°C.",
+          "severity": "moderate"
+        },
+        {
+          "name": "Douleurs musculaires",
+          "icon": "💪",
+          "frequency": 85,
+          "description": "Myalgies généralisées, courbatures intenses.",
+          "severity": "moderate"
+        },
+        {
+          "name": "Maux de tête",
+          "icon": "🤕",
+          "frequency": 80,
+          "description": "Céphalées sévères, souvent rétro-orbitaires.",
+          "severity": "moderate"
+        },
+        {
+          "name": "Troubles visuels",
+          "icon": "👁️",
+          "frequency": 20,
+          "description": "Dans les formes sévères : perte de vision temporaire ou permanente.",
+          "severity": "high"
+        }
+      ],
+      "preventionMeasures": {
+        "individual": [
+          {
+            "name": "Protection contre moustiques",
+            "icon": "🛡️",
+            "importance": "high",
+            "description": "Moustiquaires, répulsifs, vêtements couvrants, surtout en zone rurale.",
+            "checked": false
+          },
+          {
+            "name": "Éviter contact animaux",
+            "icon": "🐄",
+            "importance": "high",
+            "description": "Éviter le contact avec le sang et les tissus d'animaux d'élevage.",
+            "checked": false
+          },
+          {
+            "name": "Cuisson viande",
+            "icon": "🍖",
+            "importance": "high",
+            "description": "Bien cuire la viande et éviter le lait non pasteurisé.",
+            "checked": false
+          }
+        ],
+        "collective": [
+          {
+            "name": "Surveillance animale",
+            "icon": "🐑",
+            "importance": "high",
+            "description": "Surveillance des épizooties dans les élevages."
+          },
+          {
+            "name": "Contrôle vectoriel",
+            "icon": "🦟",
+            "importance": "medium",
+            "description": "Lutte contre les moustiques dans les zones à risque."
+          }
+        ]
+      },
+      "actionSteps": [
+        {
+          "step": 1,
+          "title": "Reconnaître",
+          "icon": "👁️",
+          "description": "Identifier les signes : fièvre, douleurs, surtout après contact avec animaux ou en zone rurale."
+        },
+        {
+          "step": 2,
+          "title": "Consulter",
+          "icon": "🏥",
+          "description": "Consulter un médecin, mentionner tout contact avec des animaux d'élevage."
+        },
+        {
+          "step": 3,
+          "title": "Test",
+          "icon": "🔬",
+          "description": "Effectuer des tests sérologiques pour confirmation."
+        },
+        {
+          "step": 4,
+          "title": "Traitement",
+          "icon": "💊",
+          "description": "Traitement symptomatique, pas de traitement antiviral spécifique disponible."
+        }
+      ],
+      "emergencyContacts": [
+        {
+          "name": "SAMU",
+          "phone": "15",
+          "type": "medical"
+        }
+      ],
+      "resources": {
+        "testingCenters": "Tests disponibles dans les laboratoires spécialisés",
+        "vaccinationCenters": "Pas de vaccin humain disponible",
+        "assistance": "Consulter les services vétérinaires et sanitaires locaux"
+      },
+      "epidemicStats": {
+        "totalCases": 85,
+        "activeCases": 12,
+        "recovered": 68,
+        "deaths": 5,
+        "severity": "low",
+        "trend": "stable",
+        "lastUpdated": "2025-12-06",
+        "regionalDistribution": [
+          {
+            "region": "Dakar",
+            "cases": 28
+          },
+          {
+            "region": "Thiès",
+            "cases": 15
+          },
+          {
+            "region": "Fatick",
+            "cases": 22
+          },
+          {
+            "region": "Autres",
+            "cases": 20
+          }
+        ]
+      }
+    },
+    {
+      "id": "covid-19",
+      "name": "Coronavirus (COVID-19)",
+      "scientificName": "SARS-CoV-2",
+      "color": "#E57373",
+      "secondaryColor": "#2563EB",
+      "icon": "🦠",
+      "image": "assets/diseases/covid.png",
+      "severity": 4,
+      "transmission": {
+        "modes": [
+          "airborne",
+          "droplets",
+          "contact"
+        ],
+        "description": "Le virus se propage principalement par les gouttelettes respiratoires lorsqu'une personne infectée tousse, éternue ou parle. Transmission possible par contact avec des surfaces contaminées."
+      },
+      "symptoms": [
+        {
+          "name": "Fièvre",
+          "icon": "🔥",
+          "frequency": 85,
+          "description": "Température supérieure à 38°C pendant plus de 2 jours. Peut être accompagnée de frissons.",
+          "severity": "moderate"
+        },
+        {
+          "name": "Toux sèche",
+          "icon": "😷",
+          "frequency": 70,
+          "description": "Toux persistante sans expectoration, souvent irritante et continue.",
+          "severity": "moderate"
+        },
+        {
+          "name": "Essoufflement",
+          "icon": "💨",
+          "frequency": 55,
+          "description": "Difficultés respiratoires, sensation d'oppression thoracique. Signe d'alerte nécessitant une consultation urgente.",
+          "severity": "high"
+        },
+        {
+          "name": "Fatigue",
+          "icon": "😵",
+          "frequency": 40,
+          "description": "Épuisement intense, faiblesse générale, difficulté à effectuer les activités quotidiennes.",
+          "severity": "moderate"
+        },
+        {
+          "name": "Perte goût/odorat",
+          "icon": "👃",
+          "frequency": 35,
+          "description": "Anosmie (perte d'odorat) et agueusie (perte du goût) soudaines, souvent sans congestion nasale.",
+          "severity": "low"
+        }
+      ],
+      "preventionMeasures": {
+        "individual": [
+          {
+            "name": "Port du masque chirurgical/N95",
+            "icon": "😷",
+            "importance": "high",
+            "description": "À porter en intérieur et dans tous les lieux publics. Changer toutes les 4 heures.",
+            "checked": false
+          },
+          {
+            "name": "Lavage des mains",
+            "icon": "👐",
+            "importance": "high",
+            "description": "Lavage fréquent avec eau et savon pendant au moins 20 secondes, ou gel hydroalcoolique.",
+            "checked": false
+          },
+          {
+            "name": "Distance sociale",
+            "icon": "↔️",
+            "importance": "high",
+            "description": "Maintenir au moins 1 à 2 mètres de distance avec les autres personnes.",
+            "checked": false
+          },
+          {
+            "name": "Éviter contacts physiques",
+            "icon": "🤝",
+            "importance": "high",
+            "description": "Éviter les poignées de main, embrassades et contacts rapprochés.",
+            "checked": false
+          },
+          {
+            "name": "Vaccination à jour",
+            "icon": "💉",
+            "importance": "high",
+            "description": "Se faire vacciner selon le calendrier vaccinal recommandé par les autorités sanitaires.",
+            "checked": false
+          }
+        ],
+        "collective": [
+          {
+            "name": "Isolement des cas suspects",
+            "icon": "🏠",
+            "importance": "high",
+            "description": "Rester à domicile en cas de symptômes ou de contact avec une personne positive."
+          },
+          {
+            "name": "Éviter rassemblements",
+            "icon": "🚫",
+            "importance": "high",
+            "description": "Limiter les regroupements, surtout en espaces clos et mal ventilés."
+          },
+          {
+            "name": "Désinfection surfaces",
+            "icon": "🧼",
+            "importance": "medium",
+            "description": "Nettoyer régulièrement les surfaces fréquemment touchées (poignées, interrupteurs, téléphones)."
+          },
+          {
+            "name": "Aération des espaces",
+            "icon": "💨",
+            "importance": "high",
+            "description": "Ouvrir les fenêtres régulièrement pour renouveler l'air intérieur."
+          }
+        ]
+      },
+      "actionSteps": [
+        {
+          "step": 1,
+          "title": "Reconnaître",
+          "icon": "👁️",
+          "description": "Identifier les signes d'alerte : fièvre persistante, essoufflement, aggravation des symptômes."
+        },
+        {
+          "step": 2,
+          "title": "Isoler",
+          "icon": "🏠",
+          "description": "Rester à domicile, éviter tout contact avec les autres membres du foyer, utiliser une chambre séparée si possible."
+        },
+        {
+          "step": 3,
+          "title": "Contacter",
+          "icon": "📞",
+          "description": "Appeler le SAMU (15) ou votre médecin traitant. Ne pas se rendre directement aux urgences."
+        },
+        {
+          "step": 4,
+          "title": "Consulter",
+          "icon": "🏥",
+          "description": "Suivre les instructions médicales, effectuer un test de dépistage si recommandé."
+        }
+      ],
+      "emergencyContacts": [
+        {
+          "name": "SAMU",
+          "phone": "15",
+          "type": "medical"
+        },
+        {
+          "name": "Urgences",
+          "phone": "141",
+          "type": "medical"
+        }
+      ],
+      "resources": {
+        "testingCenters": "Centres de dépistage disponibles dans les hôpitaux et centres de santé",
+        "vaccinationCenters": "Centres de vaccination dans les établissements de santé publics",
+        "assistance": "Ligne d'assistance COVID-19 : 0 800 130 000"
+      },
+      "epidemicStats": {
+        "totalCases": 2847,
+        "activeCases": 156,
+        "recovered": 2615,
+        "deaths": 76,
+        "severity": "moderate",
+        "trend": "decreasing",
+        "lastUpdated": "2025-12-06",
+        "regionalDistribution": [
+          {
+            "region": "Dakar",
+            "cases": 1520
+          },
+          {
+            "region": "Thiès",
+            "cases": 485
+          },
+          {
+            "region": "Saint-Louis",
+            "cases": 342
+          },
+          {
+            "region": "Autres",
+            "cases": 500
+          }
+        ]
+      }
+    },
+    {
+      "id": "malaria",
+      "name": "Paludisme (Malaria)",
+      "scientificName": "Plasmodium spp.",
+      "color": "#66BB6A",
+      "secondaryColor": "#2563EB",
+      "icon": "🦟",
+      "image": "assets/diseases/malaria.png",
+      "severity": 4,
+      "transmission": {
+        "modes": [
+          "vector",
+          "mosquito"
+        ],
+        "description": "Transmission par la piqûre de moustiques Anophèles femelles infectés, principalement actifs au crépuscule et la nuit."
+      },
+      "symptoms": [
+        {
+          "name": "Fièvre cyclique",
+          "icon": "🌡️",
+          "frequency": 95,
+          "description": "Fièvre élevée (39-40°C) survenant par cycles, souvent accompagnée de frissons intenses.",
+          "severity": "high"
+        },
+        {
+          "name": "Frissons",
+          "icon": "🥶",
+          "frequency": 90,
+          "description": "Frissons violents précédant les accès de fièvre, pouvant durer 1-2 heures.",
+          "severity": "moderate"
+        },
+        {
+          "name": "Sueurs profuses",
+          "icon": "💧",
+          "frequency": 85,
+          "description": "Transpiration abondante suivant les accès de fièvre.",
+          "severity": "moderate"
+        },
+        {
+          "name": "Maux de tête",
+          "icon": "🤕",
+          "frequency": 80,
+          "description": "Céphalées intenses, souvent généralisées.",
+          "severity": "moderate"
+        },
+        {
+          "name": "Nausées/Vomissements",
+          "icon": "🤢",
+          "frequency": 60,
+          "description": "Troubles digestifs fréquents, perte d'appétit.",
+          "severity": "moderate"
+        }
+      ],
+      "preventionMeasures": {
+        "individual": [
+          {
+            "name": "Moustiquaire imprégnée",
+            "icon": "🛏️",
+            "importance": "high",
+            "description": "Dormir sous une moustiquaire imprégnée d'insecticide, surtout la nuit.",
+            "checked": false
+          },
+          {
+            "name": "Vêtements couvrants",
+            "icon": "👕",
+            "importance": "high",
+            "description": "Porter des vêtements longs et clairs, surtout au crépuscule.",
+            "checked": false
+          },
+          {
+            "name": "Répulsifs anti-moustiques",
+            "icon": "🧴",
+            "importance": "high",
+            "description": "Utiliser des répulsifs à base de DEET ou d'icaridine sur la peau exposée.",
+            "checked": false
+          },
+          {
+            "name": "Traitement préventif",
+            "icon": "💊",
+            "importance": "high",
+            "description": "Prendre une chimioprophylaxie si vous voyagez en zone endémique.",
+            "checked": false
+          }
+        ],
+        "collective": [
+          {
+            "name": "Élimination des gîtes",
+            "icon": "💧",
+            "importance": "high",
+            "description": "Éliminer les eaux stagnantes où se reproduisent les moustiques."
+          },
+          {
+            "name": "Pulvérisation d'insecticides",
+            "icon": "🌿",
+            "importance": "medium",
+            "description": "Traitement des zones à risque avec des insecticides approuvés."
+          }
+        ]
+      },
+      "actionSteps": [
+        {
+          "step": 1,
+          "title": "Reconnaître",
+          "icon": "👁️",
+          "description": "Identifier les signes : fièvre cyclique, frissons, sueurs, surtout après séjour en zone endémique."
+        },
+        {
+          "step": 2,
+          "title": "Consulter rapidement",
+          "icon": "🏥",
+          "description": "Consulter un médecin immédiatement, mentionner tout voyage récent en zone tropicale."
+        },
+        {
+          "step": 3,
+          "title": "Test de diagnostic",
+          "icon": "🔬",
+          "description": "Effectuer un test de diagnostic rapide (TDR) ou une goutte épaisse pour confirmation."
+        },
+        {
+          "step": 4,
+          "title": "Traitement",
+          "icon": "💉",
+          "description": "Débuter le traitement antipaludique dès confirmation, selon les recommandations OMS."
+        }
+      ],
+      "emergencyContacts": [
+        {
+          "name": "SAMU",
+          "phone": "15",
+          "type": "medical"
+        }
+      ],
+      "resources": {
+        "testingCenters": "Tests disponibles dans les centres de santé et hôpitaux",
+        "vaccinationCenters": "Pas de vaccin disponible, traitement préventif uniquement",
+        "assistance": "Consulter un médecin spécialisé en maladies tropicales"
+      },
+      "epidemicStats": {
+        "totalCases": 4532,
+        "activeCases": 892,
+        "recovered": 3512,
+        "deaths": 128,
+        "severity": "high",
+        "trend": "stable",
+        "lastUpdated": "2025-12-06",
+        "regionalDistribution": [
+          {
+            "region": "Kolda",
+            "cases": 1245
+          },
+          {
+            "region": "Tambacounda",
+            "cases": 1087
+          },
+          {
+            "region": "Kédougou",
+            "cases": 956
+          },
+          {
+            "region": "Autres",
+            "cases": 1244
+          }
+        ]
+      }
+    },
+    {
+      "id": "cholera",
+      "name": "Choléra",
+      "scientificName": "Vibrio cholerae",
+      "color": "#42A5F5",
+      "secondaryColor": "#2563EB",
+      "icon": "🦠",
+      "image": "assets/diseases/cholera.png",
+      "severity": 4,
+      "transmission": {
+        "modes": [
+          "water",
+          "food",
+          "fecal-oral"
+        ],
+        "description": "Transmission par ingestion d'eau ou d'aliments contaminés par les selles de personnes infectées."
+      },
+      "symptoms": [
+        {
+          "name": "Diarrhée aqueuse",
+          "icon": "💧",
+          "frequency": 100,
+          "description": "Diarrhée profuse, liquide, en 'eau de riz', sans douleur abdominale.",
+          "severity": "high"
+        },
+        {
+          "name": "Vomissements",
+          "icon": "🤮",
+          "frequency": 80,
+          "description": "Vomissements fréquents, souvent sans nausées préalables.",
+          "severity": "high"
+        },
+        {
+          "name": "Déshydratation",
+          "icon": "💔",
+          "frequency": 90,
+          "description": "Perte rapide de liquides, pouvant entraîner un choc hypovolémique.",
+          "severity": "high"
+        },
+        {
+          "name": "Crampes musculaires",
+          "icon": "🦵",
+          "frequency": 60,
+          "description": "Crampes dues à la perte d'électrolytes.",
+          "severity": "moderate"
+        }
+      ],
+      "preventionMeasures": {
+        "individual": [
+          {
+            "name": "Eau potable",
+            "icon": "💧",
+            "importance": "high",
+            "description": "Boire uniquement de l'eau traitée, bouillie ou en bouteille scellée.",
+            "checked": false
+          },
+          {
+            "name": "Hygiène alimentaire",
+            "icon": "🍽️",
+            "importance": "high",
+            "description": "Bien cuire les aliments, éviter les fruits de mer crus, laver les légumes.",
+            "checked": false
+          },
+          {
+            "name": "Lavage des mains",
+            "icon": "👐",
+            "importance": "high",
+            "description": "Lavage fréquent avec eau et savon, surtout avant les repas et après les toilettes.",
+            "checked": false
+          },
+          {
+            "name": "Vaccination",
+            "icon": "💉",
+            "importance": "medium",
+            "description": "Vaccination recommandée pour les voyageurs en zone endémique.",
+            "checked": false
+          }
+        ],
+        "collective": [
+          {
+            "name": "Assainissement",
+            "icon": "🚰",
+            "importance": "high",
+            "description": "Amélioration de l'accès à l'eau potable et aux systèmes d'assainissement."
+          },
+          {
+            "name": "Surveillance épidémiologique",
+            "icon": "📊",
+            "importance": "high",
+            "description": "Détection précoce et réponse rapide aux foyers épidémiques."
+          }
+        ]
+      },
+      "actionSteps": [
+        {
+          "step": 1,
+          "title": "Reconnaître",
+          "icon": "👁️",
+          "description": "Identifier les signes : diarrhée profuse en 'eau de riz', vomissements, signes de déshydratation."
+        },
+        {
+          "step": 2,
+          "title": "Réhydratation immédiate",
+          "icon": "💧",
+          "description": "Commencer la réhydratation orale (SRO) immédiatement, même en route vers l'hôpital."
+        },
+        {
+          "step": 3,
+          "title": "Urgence médicale",
+          "icon": "🚑",
+          "description": "Consulter en urgence, le choléra peut être mortel en quelques heures sans traitement."
+        },
+        {
+          "step": 4,
+          "title": "Traitement",
+          "icon": "💉",
+          "description": "Réhydratation intensive (orale ou intraveineuse) et antibiotiques si nécessaire."
+        }
+      ],
+      "emergencyContacts": [
+        {
+          "name": "SAMU",
+          "phone": "15",
+          "type": "medical"
+        }
+      ],
+      "resources": {
+        "testingCenters": "Tests de diagnostic rapide disponibles dans les centres de santé",
+        "vaccinationCenters": "Centres de vaccination dans les zones à risque",
+        "assistance": "Unités de traitement du choléra (UTC) dans les hôpitaux"
+      },
+      "epidemicStats": {
+        "totalCases": 342,
+        "activeCases": 78,
+        "recovered": 248,
+        "deaths": 16,
+        "severity": "moderate",
+        "trend": "decreasing",
+        "lastUpdated": "2025-12-06",
+        "regionalDistribution": [
+          {
+            "region": "Ziguinchor",
+            "cases": 125
+          },
+          {
+            "region": "Sédhiou",
+            "cases": 98
+          },
+          {
+            "region": "Kolda",
+            "cases": 76
+          },
+          {
+            "region": "Autres",
+            "cases": 43
+          }
+        ]
+      }
+    },
+    {
+      "id": "ebola",
+      "name": "Ebola",
+      "scientificName": "Ebolavirus",
+      "color": "#EF5350",
+      "secondaryColor": "#2563EB",
+      "icon": "🦠",
+      "image": "assets/diseases/ebola.png",
+      "severity": 5,
+      "transmission": {
+        "modes": [
+          "contact",
+          "body-fluids"
+        ],
+        "description": "Transmission par contact direct avec le sang, les sécrétions, les organes ou les liquides biologiques de personnes ou animaux infectés."
+      },
+      "symptoms": [
+        {
+          "name": "Fièvre soudaine",
+          "icon": "🔥",
+          "frequency": 95,
+          "description": "Fièvre élevée (>38.5°C) apparaissant brutalement.",
+          "severity": "high"
+        },
+        {
+          "name": "Fatigue intense",
+          "icon": "😵",
+          "frequency": 90,
+          "description": "Épuisement extrême, faiblesse musculaire profonde.",
+          "severity": "high"
+        },
+        {
+          "name": "Douleurs musculaires",
+          "icon": "💪",
+          "frequency": 85,
+          "description": "Myalgies sévères, courbatures généralisées.",
+          "severity": "moderate"
+        },
+        {
+          "name": "Hémorragies",
+          "icon": "🩸",
+          "frequency": 50,
+          "description": "Dans les formes sévères : saignements internes et externes.",
+          "severity": "critical"
+        },
+        {
+          "name": "Vomissements/Diarrhée",
+          "icon": "🤮",
+          "frequency": 80,
+          "description": "Troubles digestifs sévères, souvent sanglants.",
+          "severity": "high"
+        }
+      ],
+      "preventionMeasures": {
+        "individual": [
+          {
+            "name": "Éviter contact",
+            "icon": "🚫",
+            "importance": "high",
+            "description": "Éviter tout contact avec personnes ou animaux infectés, leurs fluides corporels.",
+            "checked": false
+          },
+          {
+            "name": "Équipement protection",
+            "icon": "🛡️",
+            "importance": "high",
+            "description": "Pour le personnel soignant : équipement de protection individuelle complet.",
+            "checked": false
+          },
+          {
+            "name": "Hygiène stricte",
+            "icon": "🧼",
+            "importance": "high",
+            "description": "Lavage des mains fréquent, désinfection des surfaces.",
+            "checked": false
+          },
+          {
+            "name": "Éviter zones endémiques",
+            "icon": "🌍",
+            "importance": "high",
+            "description": "Éviter les voyages non essentiels dans les zones d'épidémie active.",
+            "checked": false
+          }
+        ],
+        "collective": [
+          {
+            "name": "Isolement strict",
+            "icon": "🏥",
+            "importance": "high",
+            "description": "Isolement immédiat et strict des cas suspects et confirmés."
+          },
+          {
+            "name": "Tracé contacts",
+            "icon": "🔍",
+            "importance": "high",
+            "description": "Identification et suivi de tous les contacts des cas confirmés."
+          },
+          {
+            "name": "Sécurité funéraire",
+            "icon": "⚰️",
+            "importance": "high",
+            "description": "Gestion sécurisée des funérailles pour éviter la transmission."
+          }
+        ]
+      },
+      "actionSteps": [
+        {
+          "step": 1,
+          "title": "Reconnaître",
+          "icon": "👁️",
+          "description": "Identifier les signes : fièvre soudaine, fatigue, surtout après contact avec cas suspect ou voyage en zone endémique."
+        },
+        {
+          "step": 2,
+          "title": "Isolement immédiat",
+          "icon": "🏠",
+          "description": "Isolement strict, éviter tout contact avec autrui, appeler les services d'urgence."
+        },
+        {
+          "step": 3,
+          "title": "Alerte sanitaire",
+          "icon": "📞",
+          "description": "Contacter immédiatement les autorités sanitaires, ne pas se rendre aux urgences sans prévenir."
+        },
+        {
+          "step": 4,
+          "title": "Prise en charge spécialisée",
+          "icon": "🏥",
+          "description": "Transport médicalisé vers un centre de traitement spécialisé Ebola."
+        }
+      ],
+      "emergencyContacts": [
+        {
+          "name": "SAMU",
+          "phone": "15",
+          "type": "medical"
+        },
+        {
+          "name": "Alerte sanitaire",
+          "phone": "141",
+          "type": "medical"
+        }
+      ],
+      "resources": {
+        "testingCenters": "Centres de traitement spécialisés Ebola uniquement",
+        "vaccinationCenters": "Vaccination disponible pour le personnel soignant et contacts à haut risque",
+        "assistance": "Coordination avec les autorités sanitaires internationales"
+      },
+      "epidemicStats": {
+        "totalCases": 3,
+        "activeCases": 1,
+        "recovered": 2,
+        "deaths": 0,
+        "severity": "critical",
+        "trend": "stable",
+        "lastUpdated": "2025-12-06",
+        "regionalDistribution": [
+          {
+            "region": "Dakar",
+            "cases": 2
+          },
+          {
+            "region": "Thiès",
+            "cases": 1
+          },
+          {
+            "region": "Autres",
+            "cases": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "influenza",
+      "name": "Grippe Saisonnière",
+      "scientificName": "Influenza virus",
+      "color": "#9575CD",
+      "secondaryColor": "#2563EB",
+      "icon": "🦠",
+      "image": "assets/diseases/influenza.png",
+      "severity": 3,
+      "transmission": {
+        "modes": [
+          "airborne",
+          "droplets",
+          "contact"
+        ],
+        "description": "Transmission par les gouttelettes respiratoires lors de la toux, éternuements, ou contact avec des surfaces contaminées."
+      },
+      "symptoms": [
+        {
+          "name": "Fièvre",
+          "icon": "🌡️",
+          "frequency": 90,
+          "description": "Fièvre élevée (38-40°C) apparaissant soudainement.",
+          "severity": "moderate"
+        },
+        {
+          "name": "Toux",
+          "icon": "😷",
+          "frequency": 85,
+          "description": "Toux sèche ou productive, souvent persistante.",
+          "severity": "moderate"
+        },
+        {
+          "name": "Courbatures",
+          "icon": "💪",
+          "frequency": 80,
+          "description": "Douleurs musculaires et articulaires généralisées.",
+          "severity": "moderate"
+        },
+        {
+          "name": "Fatigue",
+          "icon": "😴",
+          "frequency": 75,
+          "description": "Épuisement, faiblesse générale pouvant durer plusieurs jours.",
+          "severity": "moderate"
+        },
+        {
+          "name": "Maux de tête",
+          "icon": "🤕",
+          "frequency": 70,
+          "description": "Céphalées souvent intenses.",
+          "severity": "low"
+        }
+      ],
+      "preventionMeasures": {
+        "individual": [
+          {
+            "name": "Vaccination annuelle",
+            "icon": "💉",
+            "importance": "high",
+            "description": "Se faire vacciner chaque année avant la saison grippale.",
+            "checked": false
+          },
+          {
+            "name": "Lavage des mains",
+            "icon": "👐",
+            "importance": "high",
+            "description": "Lavage fréquent avec eau et savon ou gel hydroalcoolique.",
+            "checked": false
+          },
+          {
+            "name": "Éviter contacts",
+            "icon": "🤝",
+            "importance": "medium",
+            "description": "Éviter les contacts étroits avec les personnes malades.",
+            "checked": false
+          },
+          {
+            "name": "Masque si malade",
+            "icon": "😷",
+            "importance": "medium",
+            "description": "Porter un masque si vous êtes malade pour protéger les autres.",
+            "checked": false
+          }
+        ],
+        "collective": [
+          {
+            "name": "Rester chez soi",
+            "icon": "🏠",
+            "importance": "high",
+            "description": "Rester à domicile si malade, éviter de contaminer les autres."
+          },
+          {
+            "name": "Aération",
+            "icon": "💨",
+            "importance": "medium",
+            "description": "Aérer régulièrement les espaces clos."
+          }
+        ]
+      },
+      "actionSteps": [
+        {
+          "step": 1,
+          "title": "Reconnaître",
+          "icon": "👁️",
+          "description": "Identifier les signes : fièvre soudaine, courbatures, fatigue, surtout en période épidémique."
+        },
+        {
+          "step": 2,
+          "title": "Repos",
+          "icon": "🏠",
+          "description": "Rester à domicile, se reposer, boire beaucoup de liquides."
+        },
+        {
+          "step": 3,
+          "title": "Consulter si nécessaire",
+          "icon": "🏥",
+          "description": "Consulter un médecin si symptômes sévères, facteurs de risque, ou aggravation."
+        },
+        {
+          "step": 4,
+          "title": "Traitement",
+          "icon": "💊",
+          "description": "Traitement symptomatique, antiviraux si prescrits par le médecin."
+        }
+      ],
+      "emergencyContacts": [
+        {
+          "name": "Médecin traitant",
+          "phone": "Votre médecin",
+          "type": "medical"
+        }
+      ],
+      "resources": {
+        "testingCenters": "Tests rapides disponibles en pharmacie et chez le médecin",
+        "vaccinationCenters": "Vaccination disponible en pharmacie et centres de santé",
+        "assistance": "Consulter votre médecin traitant ou pharmacien"
+      },
+      "epidemicStats": {
+        "totalCases": 1876,
+        "activeCases": 423,
+        "recovered": 1445,
+        "deaths": 8,
+        "severity": "moderate",
+        "trend": "increasing",
+        "lastUpdated": "2025-12-06",
+        "regionalDistribution": [
+          {
+            "region": "Dakar",
+            "cases": 845
+          },
+          {
+            "region": "Thiès",
+            "cases": 412
+          },
+          {
+            "region": "Saint-Louis",
+            "cases": 298
+          },
+          {
+            "region": "Autres",
+            "cases": 321
+          }
+        ]
+      }
+    }
+  ]
+}
