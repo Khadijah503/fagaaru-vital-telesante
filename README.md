@@ -4,6 +4,31 @@
 
 Projet présenté au concours **POESAM (Orange)** et à la présélection du **Gov'athon 2025**.
 
+## Aperçu
+
+![Application mobile : accueil du patient, signes vitaux transmis par le bracelet, assistant MediBot.](docs/captures/cover.jpg)
+*Application mobile : accueil du patient, signes vitaux transmis par le bracelet, assistant MediBot.*
+
+![Prototype de dashboard web de surveillance sanitaire : accueil et vue d’ensemble. Les chiffres du dashboard sont des données de démonstration.](docs/captures/d1-accueil.jpg)
+*Prototype de dashboard web de surveillance sanitaire : accueil et vue d’ensemble. Les chiffres du dashboard sont des données de démonstration.*
+
+![Surveillance épidémiologique : carte des cas et alertes actives.](docs/captures/d2-surveillance.jpg)
+*Surveillance épidémiologique : carte des cas et alertes actives.*
+
+![Analytics de la population : statistiques par région et signes vitaux sur 30 jours.](docs/captures/d3-analytics.jpg)
+*Analytics de la population : statistiques par région et signes vitaux sur 30 jours.*
+
+<table><tr>
+<td width="33%" valign="top"><img src="docs/captures/m0-index.jpg" alt="Connexion par numéro de téléphone."><br><sub>Connexion par numéro de téléphone.</sub></td>
+<td width="33%" valign="top"><img src="docs/captures/m1-accueil.jpg" alt="Accueil : constantes du jour et alertes sanitaires de la région."><br><sub>Accueil : constantes du jour et alertes sanitaires de la région.</sub></td>
+<td width="33%" valign="top"><img src="docs/captures/m2-signes-vitaux.jpg" alt="Signes vitaux en direct, analyse des constantes et boutons d’urgence."><br><sub>Signes vitaux en direct, analyse des constantes et boutons d’urgence.</sub></td>
+</tr><tr>
+<td width="33%" valign="top"><img src="docs/captures/m3-diagnostic.jpg" alt="MediBot, assistant de pré-diagnostic en français, anglais et wolof."><br><sub>MediBot, assistant de pré-diagnostic en français, anglais et wolof.</sub></td>
+<td width="33%" valign="top"><img src="docs/captures/m5-carnet.jpg" alt="Carnet médical : allergies, antécédents, historique des consultations."><br><sub>Carnet médical : allergies, antécédents, historique des consultations.</sub></td>
+</tr></table>
+
+Plus de détails sur le [portfolio](https://khadijah503.github.io/#/projet/fagaaru).
+
 ## Ce que fait le projet
 
 **Le bracelet** mesure la température, la saturation en oxygène (SpO2) et la fréquence cardiaque (capteurs MLX90614 et MAX30102) et les envoie en **Bluetooth** à l'application.
